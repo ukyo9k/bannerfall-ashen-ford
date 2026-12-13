@@ -1,0 +1,66 @@
+/* Bannerfall: The Ashen Ford — page chrome around the canvas.
+   The game itself is drawn entirely on the canvas; this sheet only frames
+   it like a war-table: dark wood, brass edge, centred at any window size. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 700px at 50% -10%, #3a2c20 0%, #241a12 55%, #171008 100%);
+  color: #e8dcc2;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #1c1a20;
+  border: 3px solid #8a6a35;
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 2px #241a12,
+    0 24px 60px rgba(0, 0, 0, 0.65),
+    0 4px 18px rgba(0, 0, 0, 0.5);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+#game:focus-visible {
+  border-color: #d9b45b;
+  box-shadow:
+    0 0 0 3px rgba(217, 180, 91, 0.45),
+    0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+#fallback {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #b8a888;
+  text-align: center;
+}
+
+@media (max-height: 760px) {
+  body { padding: 8px; }
+  #fallback { display: none; }
+}

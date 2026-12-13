@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bannerfall: The Ashen Ford — a turn-based tactics game</title>
+<meta name="description" content="Five heroes, three battles, one stolen banner. A complete turn-based tactics game in the browser: grid movement, terrain cover, combat forecasts, abilities and an enemy war-band that fights back.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Bannerfall: The Ashen Ford. Turn-based tactics game. Use mouse or arrow keys, Enter to confirm, Space to end turn, H for help."></canvas>
+  <p id="fallback">Bannerfall needs JavaScript and a canvas. Click the game, then use the mouse
+  or arrow keys + Enter. Press H in game for the full help.</p>
+  <div id="test-output" hidden></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
